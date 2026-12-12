@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">EliasDoug-SubOrns</title>
+  <desc id="desc">Desenvolvimento de TCG e card games</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0b1120"/>
+      <stop offset="1" stop-color="#1b2440"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#78e0d1"/>
+      <stop offset="1" stop-color="#7295ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="20" fill="url(#background)"/>
+  <circle cx="1065" cy="30" r="220" fill="#728fff" opacity=".06"/>
+  <circle cx="730" cy="355" r="170" fill="#76dfd1" opacity=".05"/>
+  <rect x="70" y="76" width="52" height="5" rx="2.5" fill="#78e0d1"/>
+  <text x="70" y="130" fill="#a8b8d5" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4">TCG · CARD GAMES</text>
+  <text x="70" y="200" fill="#f3f6ff" font-family="Arial, sans-serif" font-size="48" font-weight="700">EliasDoug-SubOrns</text>
+  <text x="70" y="248" fill="#a8b8d5" font-family="Arial, sans-serif" font-size="22">Estratégia, criatividade e tecnologia.</text>
+  <g transform="translate(890 48)">
+    <rect x="35" y="18" width="140" height="204" rx="15" fill="#212f51" stroke="#647fb4" stroke-width="2" transform="rotate(12 105 120)"/>
+    <rect x="0" y="35" width="140" height="204" rx="15" fill="#101a30" stroke="url(#accent)" stroke-width="3" transform="rotate(-8 70 137)"/>
+    <g transform="rotate(-8 70 137)">
+      <rect x="14" y="50" width="112" height="132" rx="9" fill="#1d3150"/>
+      <path d="M70 73 97 111 70 150 43 111Z" fill="none" stroke="#78e0d1" stroke-width="3"/>
+      <path d="M70 90 84 111 70 132 56 111Z" fill="#78e0d1" opacity=".7"/>
+      <rect x="25" y="198" width="90" height="5" rx="2.5" fill="#6d84a8"/>
+      <rect x="40" y="213" width="60" height="5" rx="2.5" fill="#405879"/>
+    </g>
+  </g>
+</svg>
