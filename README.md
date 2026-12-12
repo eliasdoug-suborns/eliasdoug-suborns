@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="EliasDoug-SubOrns — desenvolvimento de TCG e card games" width="100%">
+  <img src="./assets/bg-welcome.jpg" alt="SubOrns — Pay to Win Mechanics" width="100%">
 </p>
 
 <p align="center">
